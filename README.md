@@ -1,5 +1,5 @@
 # KıdıMusic ♪ Generator
-**Ankara Build Club - Sprint 2 (11.04.2025)**
+**Ankara Build Club - Sprint 2 (11.04.2026)**
 
 **English** · [Türkçe](README.tr.md)
 
@@ -21,26 +21,26 @@ A Next.js web application that creates complete music tracks using the MiniMax M
 
 | Package | Purpose |
 |---------|---------|
-| **Next.js 15+** | React framework with App Router |
+| **Next.js 16** | React framework with App Router |
 | **React 19** | UI components & hooks |
 | **TypeScript** | Type-safe development |
-| **Tailwind CSS** | Styling & responsive design |
-| **Framer Motion** | Fluid animations and scroll effects |
+| **Tailwind CSS v4** | Styling & responsive design |
+| **Motion** | Fluid animations and scroll effects |
 | **@fal-ai/client** | MiniMax Music API integration |
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
-- Node.js 18+ and npm
+- Node.js 20.9+ and npm
 - fal.ai API key (free account at [fal.ai](https://fal.ai))
 
 ### Setup
 
 1. **Clone and install**:
 ```bash
-git clone <your-repo>
-cd minimax-music-app
+git clone https://github.com/yigitardakidiman/kidimusic-generator-app.git
+cd kidimusic-generator-app
 npm install
 ```
 
@@ -68,24 +68,28 @@ npm run dev
 ## 📋 Project Structure
 
 ```
-minimax-music-app/
+kidimusic-generator-app/
 ├── public/                    # Static assets
 ├── src/
 │   ├── app/
 │   │   ├── page.tsx           # Home page & landing
 │   │   ├── layout.tsx         # Root layout (dark theme)
-│   │   └── globals.css        # Global styles
+│   │   ├── globals.css        # Global styles (Tailwind v4)
+│   │   ├── icon.svg           # App icon
+│   │   ├── robots.ts          # robots.txt
+│   │   └── sitemap.ts         # sitemap.xml
 │   └── components/
 │       ├── CustomAudioPlayer.tsx # Custom UI for audio playback
 │       ├── Icons.tsx             # SVG icons
 │       └── MusicGenerator.tsx    # Main AI generator component
-├── .env.local                 # Environment variables
+├── .env.local                 # Environment variables (you create this, not committed)
+├── next.config.ts             # Next.js config
+├── postcss.config.mjs         # PostCSS / Tailwind v4 config
 ├── package.json               # Dependencies
-├── tailwind.config.ts         # Tailwind config
 ├── tsconfig.json              # TypeScript config
 └── README.md                  # This file
 ```
 
 ## 📝 License
 
-This project is proprietary. All rights reserved.
+This project is licensed under the [MIT License](LICENSE).

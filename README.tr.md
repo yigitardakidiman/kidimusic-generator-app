@@ -1,5 +1,5 @@
 # KıdıMusic ♪ Generator
-**Ankara Build Club - Sprint 2 (11.04.2025)**
+**Ankara Build Club - Sprint 2 (11.04.2026)**
 
 [English](README.md) · **Türkçe**
 
@@ -21,26 +21,26 @@ fal.ai'nin MiniMax Music 2.6 yapay zeka modelini kullanarak sıfırdan ve tam bi
 
 | Paket | Kullanım Amacı |
 |---------|---------|
-| **Next.js 15+** | App Router özellikli React framework'ü |
+| **Next.js 16** | App Router özellikli React framework'ü |
 | **React 19** | Kullanıcı arayüzü bileşenleri ve hook'lar |
 | **TypeScript** | Tip güvenli geliştirme |
-| **Tailwind CSS** | Stil ve duyarlı tasarım |
-| **Framer Motion** | Akıcı animasyonlar ve kaydırma efektleri |
+| **Tailwind CSS v4** | Stil ve duyarlı tasarım |
+| **Motion** | Akıcı animasyonlar ve kaydırma efektleri |
 | **@fal-ai/client** | MiniMax Music API entegrasyonu |
 
 ## 🚀 Başlangıç
 
 ### Gereksinimler
 
-- Node.js 18+ ve npm
+- Node.js 20.9+ ve npm
 - fal.ai API anahtarı ([fal.ai](https://fal.ai) üzerinden ücretsiz hesap açabilirsiniz)
 
 ### Kurulum
 
 1. **Projeyi indirin ve bağımlılıkları kurun**:
 ```bash
-git clone <your-repo>
-cd minimax-music-app
+git clone https://github.com/yigitardakidiman/kidimusic-generator-app.git
+cd kidimusic-generator-app
 npm install
 ```
 
@@ -68,24 +68,28 @@ npm run dev
 ## 📋 Proje Yapısı
 
 ```
-minimax-music-app/
+kidimusic-generator-app/
 ├── public/                    # Statik dosyalar
 ├── src/
 │   ├── app/
 │   │   ├── page.tsx           # Ana sayfa
 │   │   ├── layout.tsx         # Kök düzen dosyası (koyu tema ayarları)
-│   │   └── globals.css        # Global CSS stilleri
+│   │   ├── globals.css        # Global CSS stilleri (Tailwind v4)
+│   │   ├── icon.svg           # Uygulama ikonu
+│   │   ├── robots.ts          # robots.txt
+│   │   └── sitemap.ts         # sitemap.xml
 │   └── components/
 │       ├── CustomAudioPlayer.tsx # Özel ses oynatıcı bileşeni
 │       ├── Icons.tsx             # SVG ikonlar
 │       └── MusicGenerator.tsx    # Ana yapay zeka üretici bileşeni
-├── .env.local                 # Ortam değişkenleri
+├── .env.local                 # Ortam değişkenleri (sizin oluşturduğunuz dosya, repoda yok)
+├── next.config.ts             # Next.js ayarları
+├── postcss.config.mjs         # PostCSS / Tailwind v4 ayarları
 ├── package.json               # Proje bağımlılıkları
-├── tailwind.config.ts         # Tailwind ayarları
 ├── tsconfig.json              # TypeScript ayarları
 └── README.md                  # Bu dosya
 ```
 
 ## 📝 Lisans
 
-Bu proje tescillidir. Tüm hakları saklıdır.
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
